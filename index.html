@@ -72,8 +72,8 @@
                     // 3. Initialize the table
                     $('#channelTable').DataTable({
                         data: tableData,
-                        pageLength: 25, // Shows 25 channels per page
-                        order: [[0, 'asc'], [1, 'asc']], // Sorts alphabetically 
+                        pageLength: 100, // Shows 25 channels per page
+                        order: [[0, 'desc'], [1, 'asc']], // Sorts alphabetically 
                         language: {
                             search: "Search Channels:" // Customizes the search bar text
                         }
